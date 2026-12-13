@@ -187,5 +187,5 @@ https://github.com/user-attachments/assets/10b2f773-1543-4cb7-95d0-f7b8f7eae695
 - **運用導線の検証（LINE連携）**  
 　LINE登録 → クーポン → 商品導線 → 販売 までのマーケティング導線を検証。
 
-
+### [⬅ ポートフォリオTOPに戻る](https://github.com/non-web-support/portfolio-top)
 
