@@ -249,7 +249,7 @@ https://github.com/user-attachments/assets/862fd7e4-50f5-4e26-ae4a-35fb02ebe383
 
 <br><br>
 
-[ShopifyポートフォリオTOPに戻る](https://github.com/non-web-support/shopify-portfolio)
+### [⬅ ポートフォリオTOPに戻る](https://github.com/non-web-support/portfolio-top)
 
 <br><br>
 
